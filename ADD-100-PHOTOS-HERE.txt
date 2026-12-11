@@ -1,0 +1,3 @@
+Add your 100 gallery images in this folder.
+Name them exactly: 1 (1).jpg through 1 (100).jpg.
+If using PNG or WEBP, update FILE_EXTENSION in gallery.html.
